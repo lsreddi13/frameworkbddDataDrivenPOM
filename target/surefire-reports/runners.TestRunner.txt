@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: runners.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 15.69 s <<< FAILURE! -- in runners.TestRunner
+runners.TestRunner.runScenario["failure login", "Login functionality"](1) -- Time elapsed: 8.298 s <<< FAILURE!
+java.lang.AssertionError: expected [Invalid credentialsss] but found [Invalid credentials]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at stepdefinitions.LoginSteps.validateErrorMessage(LoginSteps.java:62)
+	at ✽.validate error message(file:///Users/sasidhar/eclipse-workspace/demoPOM/src/test/resources/features/login.feature:8)
+
